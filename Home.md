@@ -1,7 +1,6 @@
 Welcome to the tots-project wiki!
 
 ## Projets
-* Projets
 * Taxi
 * Cconnect
 * ovulation
@@ -34,5 +33,7 @@ Welcome to the tots-project wiki!
 * Heroku
 * MongoDB
 * REACTJS / AngularJS
+* Firebase
+* LiveChat
 * CodeSandBox
 
