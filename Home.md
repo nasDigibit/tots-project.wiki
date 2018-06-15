@@ -33,5 +33,6 @@ Welcome to the tots-project wiki!
 * GIT
 * Heroku
 * MongoDB
-* REACTJS
+* REACTJS / AngularJS
+* CodeSandBox
 
