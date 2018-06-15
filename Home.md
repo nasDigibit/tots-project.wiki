@@ -37,4 +37,5 @@ Welcome to the tots-project wiki!
 * LiveChat
 * CodeSandBox
 * desktop.github
+* code.visualstudio
 
